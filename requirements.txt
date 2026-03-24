@@ -1,0 +1,7 @@
+streamlit
+earthengine-api
+geopandas
+pandas
+folium
+shapely
+pyogrio
